@@ -85,12 +85,12 @@ Agents should also file friction in a standard format: what happened, what was w
 
 ## What I plan to do next
 
-1. Add a success metric, scope and rollback owner to each new feature flag and release agreement.
-2. Schedule one isolated restore drill for an Azure service we own, and record the restore time and any gaps.
-3. Confirm that backups for one production database are stored outside the resource they protect, and document where.
-4. Adopt the three-level evidence table (composes, extends, one-way door) for one team, with an acceptance summary and a high-risk approval rule in agent pull requests.
-5. Start a friction log with a daily sweep for one engineering team, and add telemetry before removing any unclear code path.
+1. Give every new feature flag a success metric, a clear scope and an owner for rolling it back.
+2. Run an isolated restore drill, and record how long the restore takes and what gaps it exposes.
+3. Check that backups are stored outside the resources they protect.
+4. Match the evidence for each change to its risk, with human approval for one-way doors.
+5. Keep a friction log with a regular sweep, and add telemetry before removing code whose purpose is unclear.
 
-None of this needs a new platform. I'll share results from the first restore drill once it has run.
+None of this needs a new platform. I'll share what I learn as I put these into practice.
 
 *Course material referenced: the Mega.Dev course, Week 3 (S03E01 to S03E05) and the Author's Day Q&A. Opinions and plans are my own.*
